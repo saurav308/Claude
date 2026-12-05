@@ -109,7 +109,7 @@ Word ⟺ image (#23) on *crusher hopper and conveyor, aggregate, coal and sand h
 ### S15 · 5:52–6:10 · The screenshot card (7-point checklist)
 **VO:** ये card screenshot ले लो — सात बातें, machine देखने से पहले। आज के price bands, सब models और guides — link नीचे।
 **EN sub:** Screenshot this card: seven things before you look at a machine. Today's price bands, every model and the guides: link below.
-**Card:** `1 TRUCKS/DAY × TONNES/TRUCK (WEIGHBRIDGE) = TONNES/DAY` · `2 TIME ONE TRUCK ON THE JCB → LOADING HOURS/DAY` · `3 TONNES PER PASS = BUCKET M³ × DENSITY × FILL FACTOR` · `4 PASSES PER TRUCK: 4–6 · DUMP HEIGHT OVER YOUR BODY` · `5 LANDED QUOTE: EX-FACTORY · GST · TRANSPORT · RTO · INSURANCE · TCS · EXTRAS` · `6 DEMO ON YOUR HEAP + TRUCK · TYRES FOR YOUR GROUND · TRANSMISSION QUESTION · PARTS` · `7 TOP-UP DIESEL · TRIPS LOG · PER TONNE · STOCKPILE · HIRE BASIS` · footer `desimachines.com/wheel-loader`
+**Card:** `1 TRUCKS/DAY × TONNES/TRUCK (WEIGHBRIDGE) = TONNES/DAY` · `2 TIME ONE TRUCK ON THE JCB → LOADING HOURS/DAY` · `3 TONNES PER PASS = BUCKET M³ × DENSITY × FILL FACTOR` · `4 PASSES PER TRUCK: 4–6 · DUMP HEIGHT + REACH OVER YOUR BODY` · `5 LANDED QUOTE: EX-FACTORY · GST · TRANSPORT · RTO · INSURANCE · TCS · EXTRAS` · `6 DEMO ON YOUR HEAP + TRUCK · TYRES FOR YOUR GROUND · TRANSMISSION QUESTION · PARTS` · `7 TOP-UP DIESEL · TRIPS LOG · PER TONNE · STOCKPILE · HIRE BASIS` · footer `desimachines.com/wheel-loader`
 
 ### S16 · 6:10–6:34 · Brand-principle close
 **Shot:** most energetic shot: the loader charging the heap, bucket heaped, rising and dumping into a tipper at speed, dust in low sun; the host.
