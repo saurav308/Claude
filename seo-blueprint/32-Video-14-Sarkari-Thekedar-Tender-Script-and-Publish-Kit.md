@@ -104,7 +104,7 @@ Word ⟺ image (#23) on *signboard, PAN, GST and Udyam certificates, ITR bundle,
 **Shot:** host with the filled card; rule card lower-third; sound logo.
 **VO:** आज का rule। पहले class, फिर tender। NIT line by line, फिर bid। bid अपने cost से — L1 के लिए नहीं। और retention और DLP को cash flow में गिनो — जीतने से पहले।
 **EN sub:** Today's rule. First the class, then the tender. The NIT line by line, then the bid. Bid from your cost, not for L1. And count retention and the DLP in the cash flow, before you win.
-**Chip:** `TODAY'S RULE · PEHLE CLASS, PHIR TENDER · NIT LINE-BY-LINE, PHIR BID · BID COST SE, L1 KE LIYE NAHI · RETENTION + DLP IN THE CASH FLOW`
+**Chip:** `TODAY'S RULE · CLASS FIRST, THEN THE TENDER · NIT LINE BY LINE, THEN THE BID · BID FROM COST, NOT FOR L1 · RETENTION + DLP IN THE CASH FLOW`
 
 ### S15 · 6:04–6:20 · The screenshot card (7-point checklist)
 **VO:** ये card screenshot ले लो — सात बातें, पहले tender से पहले। registration की पूरी guide — हर state की — और live tenders, link नीचे।
