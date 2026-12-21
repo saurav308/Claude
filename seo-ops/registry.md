@@ -179,6 +179,8 @@ Tracked here so each Mon/Thu Site Inventory read can re-check specific known URL
 
 **Update (2026-12-18→12-20): clean for 2 more days, then `/hindustan/` had a fresh full 3-flag episode (12-20)** — its first recurrence since the 12-13/12-14 episode, about a week quiet. `/bull-2/`, `/wheel-loader/`, and `/transit-mixer/` all sat out clean the same day. Same established pattern — one cluster member firing at a time, never all four together. No change to the recommendation.
 
+**Update (2026-12-21): `/hindustan/` cleared again (confirmed via Site Inventory), and `/transit-mixer/` recurred the same day (HTTP 301, its 6th occurrence overall)** — the usual negative correlation, one member clearing as another fires. As always, Site Inventory's own Robots/Sitemap columns read clean for `/transit-mixer/` even with the live 301 alert active — confirming yet again that this check doesn't capture the live redirect state. `/bull-2/` and `/wheel-loader/` both stayed clean. No change to the recommendation.
+
 None of the first four entries above (`/skid-steer-loader/vertical-lift/`, `/skid-steer-loader/radial-lift/`, `/blog/excavator-attachments-guide-types-benefits/`, `/komatsu/`) have been confirmed fixed or confirmed intentional by Saurav as of 2026-11-22. Each Site Inventory pass should re-check this list directly by URL (cheap) in addition to whatever broader row-scan it has budget for.
 
 ## New finding (2026-12-08, not yet investigated): `/compare/*` pages carry a large noindex count
