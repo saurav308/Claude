@@ -183,6 +183,8 @@ Tracked here so each Mon/Thu Site Inventory read can re-check specific known URL
 
 **Update (2026-12-22): `/transit-mixer/`'s alert broke after this 6th occurrence — absent from today's Alerts tab, the whole cluster (`/bull-2/`, `/wheel-loader/`, `/hindustan/`, `/transit-mixer/`) reading clean simultaneously for the first time since the cluster was identified.** Not independently confirmed via Site Inventory today (not a scheduled Mon/Thu read) — treat as "the daily page-check found nothing," not a confirmed fix. Worth checking directly on the next Site Inventory read (Thursday) before reading too much into one quiet day.
 
+**Update (2026-12-23): confirmed right to be cautious — `/bull-2/` recurred the very next day, full 3-flag pattern (noindex, no canonical, 0 H1).** The 12-22 "fully clean simultaneously" reading was a single quiet day, not progress toward resolution. This directly sets up Thursday's scheduled Site Inventory read, which should check `/bull-2/` first. No change to the long-standing "needs a direct technical look" recommendation — if anything, this reinforces it, since even the cluster's best-ever day (all 4 clean at once) didn't hold past 24 hours.
+
 None of the first four entries above (`/skid-steer-loader/vertical-lift/`, `/skid-steer-loader/radial-lift/`, `/blog/excavator-attachments-guide-types-benefits/`, `/komatsu/`) have been confirmed fixed or confirmed intentional by Saurav as of 2026-11-22. Each Site Inventory pass should re-check this list directly by URL (cheap) in addition to whatever broader row-scan it has budget for.
 
 ## New finding (2026-12-08, not yet investigated): `/compare/*` pages carry a large noindex count
